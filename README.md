@@ -10,6 +10,9 @@ Ce dépôt montre comment préparer automatiquement un rapport Excel : fusion de
 **Entrée :** `test_final.xlsx` (fichier de ventes désordonné)
 **Sortie :** `rapport_test.xlsx` avec 3 feuilles : `Par product`, `Par ville`, `Données nettoyées`
 
+## Exemple : données nettoyées
+![Données nettoyées](donnees_nettoyees.png)
+
 ![Rapport généré](rapport_test.PNG)
 
 ### Utilisation
@@ -46,9 +49,6 @@ Fichier Excel désordonné, puis fichier nettoyé avec `day6.py` :
 
 ![Avant](before.png)
 ![Après](after.png)
-
-## Exemple : données nettoyées
-![Données nettoyées](donnees_nettoyees.png)
 
 ## Rapport final
 ![Rapport final](rapport_final.PNG)

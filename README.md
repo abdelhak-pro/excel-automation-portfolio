@@ -47,6 +47,8 @@ Fichier Excel désordonné, puis fichier nettoyé avec `day6.py` :
 ![Avant](before.png)
 ![Après](after.png)
 
+![Données nettoyées](donnees_nettoyees.png)
+
 ## Rapport final
 ![Rapport final](rapport_final.PNG)
 
